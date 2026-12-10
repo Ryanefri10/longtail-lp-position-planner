@@ -1,0 +1,406 @@
+{
+  "fetched_at": "2026-12-11T04:20:00+07:00",
+  "source": "api.geckoterminal.com/api/v2/networks/solana/pools",
+  "pools": [
+    {
+      "name": "SOL / USDC",
+      "addr": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "dex": "orca",
+      "vol24": 67626875.556747,
+      "tvl": 14301908.7335,
+      "price": "58.73526",
+      "base": "solana_So11111111111111111111111111111111111111112",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "SOL / USDC",
+      "addr": "8sKQHfjNhvmAw94PhfvfMcytmqW6jmxvwieYyzXCCPu",
+      "dex": "humidifi",
+      "vol24": 27698886.5670487,
+      "tvl": 97962.0749,
+      "price": "58.920762521249827689872089811747839910179021435",
+      "base": "solana_So11111111111111111111111111111111111111112",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "STRN / SOL",
+      "addr": "4mqysmis4ep9pKziuoo7dDXQ5asZL34o27gszW8aA7Qs",
+      "dex": "pumpswap",
+      "vol24": 15867363.8068608,
+      "tvl": 184365.1245,
+      "price": "0.000143955579819289339916039219999110022885111020525071303524153071",
+      "base": "solana_H2GBJX3MoZ4XTh3gL4bj6Ejo9qFxtaESYnuamFbRQjK9",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "DAC / SOL",
+      "addr": "B6ozBEKgGxi5J1yk6NhZZ9XaCMJ7npt2k45hGnvcjuh6",
+      "dex": "pumpswap",
+      "vol24": 15659671.37005,
+      "tvl": 96104.64,
+      "price": "0.000110084803212129808090402528185665243364541833021244836297415745",
+      "base": "solana_J8xRfnZpVVsLz5YQr7ViWzLgACsXWsq49YgL34PEcDUY",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "USDT / USDC",
+      "addr": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+      "dex": "byreal",
+      "vol24": 15420552.6622869,
+      "tvl": 1084675.8764,
+      "price": "0.995082852329129848734",
+      "base": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "PUMPCHAN / SOL",
+      "addr": "6QXCXZphjgaqpMG317FPX59ABf9omo98PcoztEXbAsZq",
+      "dex": "pumpswap",
+      "vol24": 15371381.5601793,
+      "tvl": 136776.9315,
+      "price": "0.000151919781802317019305388079844985410499401223863968094451859904",
+      "base": "solana_CZkCS3eBLJQDFyHTQ4bZceF8GQkx16tTrA44x4amtkfU",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "ANT / USDC",
+      "addr": "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
+      "dex": "meteora",
+      "vol24": 14109665.0520394,
+      "tvl": 661349.4806,
+      "price": "115.9504922239112162912838648836662231009211640047029851256572",
+      "base": "solana_ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "SOL / USDC",
+      "addr": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+      "dex": "raydium-clmm",
+      "vol24": 13576510.4507574,
+      "tvl": 5007984.231,
+      "price": "58.73526",
+      "base": "solana_So11111111111111111111111111111111111111112",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "ZETA / SOL",
+      "addr": "EdXDmjt1fzZmhZFHBtmLNiXrtuB7pWmMiHMTTznFVGkX",
+      "dex": "pumpswap",
+      "vol24": 12723824.1753919,
+      "tvl": 207008.2658,
+      "price": "0.00012370702650429735458133849119191672360139377969700846888417339",
+      "base": "solana_EepSkaYpuzLqV6eT21GvqVqfZZGq6bPtghnuRXrsNhoB",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "cbBTC / WBTC",
+      "addr": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
+      "dex": "orca",
+      "vol24": 11745531.0526586,
+      "tvl": 1014498.5814,
+      "price": "47357.66342961455931288",
+      "base": "solana_cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+      "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+    },
+    {
+      "name": "cbBTC / USDC",
+      "addr": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
+      "dex": "orca",
+      "vol24": 11473368.2947866,
+      "tvl": 2862049.2552,
+      "price": "47413.86185524584339648",
+      "base": "solana_cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "WBTC / SOL",
+      "addr": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
+      "dex": "orca",
+      "vol24": 9459667.58859601,
+      "tvl": 1439315.3606,
+      "price": "47402.24006084210268705",
+      "base": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "NVDAx / USDC",
+      "addr": "49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6",
+      "dex": "raydium-clmm",
+      "vol24": 8082589.64917993,
+      "tvl": 2297996.6506,
+      "price": "125.5008362848030059948",
+      "base": "solana_Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "SOL / USDC",
+      "addr": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
+      "dex": "meteora",
+      "vol24": 6515498.18964616,
+      "tvl": 172940.674,
+      "price": "58.954523455085209426019026609320946991069829146",
+      "base": "solana_So11111111111111111111111111111111111111112",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "SPYx / USDC",
+      "addr": "4pCZCVEiYyT4efNdXUdL2tJF8VGMgiMXrZWq6FiNXhRw",
+      "dex": "raydium-clmm",
+      "vol24": 6492823.03275786,
+      "tvl": 281843.0178,
+      "price": "706.187096688271156434",
+      "base": "solana_XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "QEPE / WBTC",
+      "addr": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+      "dex": "pumpswap",
+      "vol24": 6253686.31587898,
+      "tvl": 73799.035,
+      "price": "0.000301577146317535412076744109242115513014890832532082780992833966",
+      "base": "solana_A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+    },
+    {
+      "name": "WBTC / SOL",
+      "addr": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
+      "dex": "meteora",
+      "vol24": 5754815.83224469,
+      "tvl": 227497.9891,
+      "price": "47481.4073519622503389160590779556141786395559098126373440203112",
+      "base": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "AU79 / SOL",
+      "addr": "29Q9uChzZqWShQsefZPkrFM31w947aPvSg4FHi6LnLKk",
+      "dex": "pumpswap",
+      "vol24": 5151173.9048709,
+      "tvl": 2081965.2598,
+      "price": "1.02608096322731906070270829213962561616396056311580498882802692",
+      "base": "solana_CQAQvPVQVYJ5sP2bQSCRemkMMi9JzFvuw19MiexEpump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "SOL / USDC",
+      "addr": "DJNtGuBGEQiUCWE8F981M2C3ZghZt2XLD8f2sQdZ6rsZ",
+      "dex": "pancakeswap-v3-solana",
+      "vol24": 4744048.04262719,
+      "tvl": 565030.3472,
+      "price": "58.7998092112481",
+      "base": "solana_So11111111111111111111111111111111111111112",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "CASH / USDC",
+      "addr": "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
+      "dex": "orca",
+      "vol24": 4255819.11959762,
+      "tvl": 2673444.7585,
+      "price": "0.9997735036167799568064",
+      "base": "solana_CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "cbBTC / SOL",
+      "addr": "Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS",
+      "dex": "meteora",
+      "vol24": 3645299.68713194,
+      "tvl": 82071.1692,
+      "price": "47427.9962272308534863447033369419770973161055601204770473093594",
+      "base": "solana_cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "TWO / SOL",
+      "addr": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "dex": "pumpswap",
+      "vol24": 3545525.5501402,
+      "tvl": 90972.6699,
+      "price": "0.00129486943900891729247892176480303320937880137124338423813334828",
+      "base": "solana_7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "SHRINCS / WBTC",
+      "addr": "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc",
+      "dex": "pumpswap",
+      "vol24": 2221397.77392354,
+      "tvl": 24125.383,
+      "price": "0.000075297804451960671208810729728779189187311006371574937282708986",
+      "base": "solana_4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
+      "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh"
+    },
+    {
+      "name": "SOL / USDC",
+      "addr": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+      "dex": "raydium",
+      "vol24": 2115402.38796309,
+      "tvl": 9483852.2204,
+      "price": "58.73526",
+      "base": "solana_So11111111111111111111111111111111111111112",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "SPCXx / USDC",
+      "addr": "ASAxmEaTT1HFe3mVC3zbKDE4tuB28W7732XQrEMBM5W2",
+      "dex": "orca",
+      "vol24": 2038929.81028007,
+      "tvl": 143993.0219,
+      "price": "138.7217492491297884822",
+      "base": "solana_Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "bob / SOL",
+      "addr": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+      "dex": "pumpswap",
+      "vol24": 1982339.5590648,
+      "tvl": 48598.8008,
+      "price": "0.00025882518535049157891190623805144334998703428592576384321439964",
+      "base": "solana_A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "PUMPCHAN / PUMP",
+      "addr": "CZteCfBNqcGfiv5QWtJSnMPr5eqvp85ZMML93UkMTXaN",
+      "dex": "pumpswap",
+      "vol24": 1623341.70831615,
+      "tvl": 23137.3286,
+      "price": "0.0000446810380552196051863256485887785362483201654236145173651679232",
+      "base": "solana_2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump",
+      "quote": "solana_pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+    },
+    {
+      "name": "RUMORS / SOL",
+      "addr": "B8Y92CYZFhKYuVREghxJxwfXcJuAntQDvBHrP3M5HYHf",
+      "dex": "pumpswap",
+      "vol24": 1576049.02697421,
+      "tvl": 42894.5562,
+      "price": "0.000049528634346568439346107783966626896950740566992540791654685844",
+      "base": "solana_CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "WBTC / USDC",
+      "addr": "55BrDTCLWayM16GwrMEQU57o4PTm6ceF9wavSdNZcEiy",
+      "dex": "orca",
+      "vol24": 1395916.54410072,
+      "tvl": 90730.8725,
+      "price": "47452.417702150664575314",
+      "base": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "BITPE / SOL",
+      "addr": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+      "dex": "pumpswap",
+      "vol24": 1353565.46156651,
+      "tvl": 66885.8383,
+      "price": "0.00098660305863401604817351556850197498315893146128987539130826315",
+      "base": "solana_4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "qrBTC / SOL",
+      "addr": "EUHJMcYfcUMjwp29UzfkdM9eF3NVWgLC1m7yRwif5427",
+      "dex": "pumpswap",
+      "vol24": 1192097.54418103,
+      "tvl": 65058.8267,
+      "price": "0.00041004311559974505242098848686676331898711372198737253561067246",
+      "base": "solana_8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "UEI / SOL",
+      "addr": "ChnkwCm9vQZwNJgaYV4eQM95rn3PFFEa26CCHq8i9o2T",
+      "dex": "pumpswap",
+      "vol24": 1165391.04751902,
+      "tvl": 24578.7546,
+      "price": "0.000115724871575666238018266068508555531315091517500725023157588644",
+      "base": "solana_9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "AU79 / SOL",
+      "addr": "2u3AirNGo3xggP941oWV9fzBXs2ba7PA5EzkwutT8451",
+      "dex": "pumpswap",
+      "vol24": 1139776.65625973,
+      "tvl": 2214300.2678,
+      "price": "1.1839449062634272697109531612551874246416409134378835058307494",
+      "base": "solana_dzs7u3RWCYPg9d5qM9CaJsKso5c4nkKaT95P6Hspump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "SOL / USDT 0.01%",
+      "addr": "3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF",
+      "dex": "raydium-clmm",
+      "vol24": 1002995.57309705,
+      "tvl": 473210.3624,
+      "price": "58.73526",
+      "base": "solana_So11111111111111111111111111111111111111112",
+      "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+    },
+    {
+      "name": "QOGE / SOL",
+      "addr": "8dKfgmdyStBsML1TDXRgHx3jTuow6DKFqghLmWic38FU",
+      "dex": "pumpswap",
+      "vol24": 839025.470632759,
+      "tvl": 45505.1751,
+      "price": "0.000059073837100393701563536872039543773704942261355915187144795578",
+      "base": "solana_8iaiHNz11FSwZrWFWbXmgCYoGqm2sUCoPP2UaE59pump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "SOL / USDC",
+      "addr": "CYbD9RaToYMtWKA7QZyoLahnHdWq553Vm62Lh6qWtuxq",
+      "dex": "raydium-clmm",
+      "vol24": 823213.270193156,
+      "tvl": 238346.3819,
+      "price": "58.73526",
+      "base": "solana_So11111111111111111111111111111111111111112",
+      "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    },
+    {
+      "name": "AU79 / SOL",
+      "addr": "6jzoSaR2PmbV1SeAZmswFzEwQgf2mEUNzVr8Hnue6k7x",
+      "dex": "pumpswap",
+      "vol24": 809216.854768382,
+      "tvl": 2761754.42,
+      "price": "1.83919194158545618433505539096053414965441158980865664816229678",
+      "base": "solana_pAQkvqWRPAiDc2ipJYpmHitKkYQTkUKFERas52kpump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "AU79 / SOL",
+      "addr": "8LRRZjca6D91B2zovK24AHcSzoJSF6Ny5eReBeMeBZJF",
+      "dex": "pumpswap",
+      "vol24": 435351.429300852,
+      "tvl": 1035980.8735,
+      "price": "0.25872017167740278529776694478301615024215526981587402057085725",
+      "base": "solana_H48h6c9er45UCrRhTwwjFCgXjTTVVYnZCXqQf5TYpump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "USOV / SOL",
+      "addr": "236Jh6Fkn1VcUMzrErwnMdoBpoTzQfQJpKB6k5MPLWHd",
+      "dex": "pumpswap",
+      "vol24": 402026.533987696,
+      "tvl": 360570.3533,
+      "price": "0.0305573206494005013299024164395336940336141560874227593944974964",
+      "base": "solana_6s3ErX77pwZ2CUvzBGdDJ3wbHxaigYqz3fJBBbeHpump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    },
+    {
+      "name": "UBF / SOL",
+      "addr": "FbokYNtkxwXFDyUAbLZ2mUUJupHGMiRcoyD7qr86CKi3",
+      "dex": "pumpswap",
+      "vol24": 345915.600358938,
+      "tvl": 659051.352,
+      "price": "0.10525240411729866148258685389625078132646094418527746322528852",
+      "base": "solana_3hynB9UCvNEgTv6sba83Jrk27Hhp8yo2YD57HFM1pump",
+      "quote": "solana_So11111111111111111111111111111111111111112"
+    }
+  ]
+}
