@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LP Position Planner — Solana | CoinGecko Data</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <h1>LP Position Planner <span class="badge-sol">Solana</span></h1>
+    <p class="sub">Estimate fees vs. impermanent loss before you provide liquidity on
+      Raydium, Orca or Meteora — with live pool data and onchain verification.</p>
+    <p class="attr">Pool &amp; price data: <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a>
+      (GeckoTerminal onchain API) &middot; Onchain verification: Solana RPC &middot;
+      <span id="health">checking upstreams…</span></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- 1. Pool picker -->
+  <section class="card">
+    <h2>1. Pick a Solana pool</h2>
+    <p class="hint">Live top pools by 24h volume. Click a row to load it into the planner.
+      Search by token symbol or paste a pool address.</p>
+    <div class="row">
+      <input id="pool-search" type="text" placeholder="Search: SOL, USDC, JUP, BONK… or pool address">
+      <button id="refresh-pools" class="btn">Refresh</button>
+    </div>
+    <p id="pools-meta" class="meta"></p>
+    <div class="table-wrap">
+      <table id="pool-table">
+        <thead><tr>
+          <th>Pool</th><th>DEX</th><th>Price (USD)</th>
+          <th>24h Volume</th><th>TVL</th><th>24h Txns</th><th>24h</th>
+        </tr></thead>
+        <tbody><tr><td colspan="7" class="loading">Loading live pools from CoinGecko…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 2. Pool detail + onchain verification -->
+  <section class="card" id="pool-detail" hidden>
+    <h2>2. Pool detail &amp; onchain verification</h2>
+    <div id="pool-summary" class="grid2"></div>
+    <div id="onchain-box" class="onchain"></div>
+  </section>
+
+  <!-- 3. Planner form -->
+  <section class="card" id="planner" hidden>
+    <h2>3. Your position</h2>
+    <form id="plan-form">
+      <div class="form-grid">
+        <label>Capital (USD)
+          <input id="in-capital" type="number" min="10" step="100" value="10000" required>
+        </label>
+        <label><span class="nowrap">Lower price (USD per <span class="base-sym">base</span>)</span>
+          <input id="in-lower" type="number" min="0" step="any" required>
+        </label>
+        <label><span class="nowrap">Upper price (USD per <span class="base-sym">base</span>)</span>
+          <input id="in-upper" type="number" min="0" step="any" required>
+        </label>
+        <label>Fee tier
+          <select id="in-fee">
+            <option value="0.0001">0.01%</option>
+            <option value="0.0005">0.05%</option>
+            <option value="0.0025" selected>0.25%</option>
+            <option value="0.01">1.00%</option>
+          </select>
+        </label>
+        <label>Holding period (days)
+          <select id="in-days">
+            <option value="7">7 days</option>
+            <option value="30" selected>30 days</option>
+            <option value="90">90 days</option>
+            <option value="365">365 days</option>
+          </select>
+        </label>
+        <label>Expected price move
+          <select id="in-expected">
+            <option value="-0.5">−50%</option>
+            <option value="-0.25">−25%</option>
+            <option value="-0.1">−10%</option>
+            <option value="0" selected>0% (flat)</option>
+            <option value="0.1">+10%</option>
+            <option value="0.25">+25%</option>
+            <option value="0.5">+50%</option>
+            <option value="1">+100%</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <span class="hint">Quick range:</span>
+        <button type="button" class="btn small" data-range="0.10">±10%</button>
+        <button type="button" class="btn small" data-range="0.25">±25%</button>
+        <button type="button" class="btn small" data-range="0.50">±50%</button>
+        <button type="button" class="btn small" data-range="full">Full range</button>
+        <button type="submit" class="btn primary">Calculate plan</button>
+      </div>
+      <p id="form-error" class="error" hidden></p>
+    </form>
+  </section>
+
+  <!-- 4. Results -->
+  <section class="card" id="results" hidden>
+    <h2>4. Estimated outcome</h2>
+    <div id="headline" class="cards"></div>
+    <h3>Scenarios — what happens if the price moves?</h3>
+    <div class="table-wrap">
+      <table id="scenario-table">
+        <thead><tr>
+          <th>Price move</th><th>End price</th><th>In range?</th>
+          <th>Fees</th><th>Impermanent loss</th><th>Net P&amp;L</th><th>Net %</th>
+          <th>Position at end</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <h3>Net P&amp;L vs. price move</h3>
+    <div id="chart"></div>
+    <div class="assumptions">
+      <h3>Assumptions — read before trusting the numbers</h3>
+      <ul>
+        <li><strong>Fees are a conservative baseline:</strong> your share of pool fees is
+          estimated as <em>capital ÷ pool TVL</em>, assuming liquidity is uniformly
+          distributed and 24h volume stays constant. A concentrated range that stays
+          in range typically earns <em>more</em> than this. Fees stop accruing once
+          the price exits your range (we credit half the period's fees in that case).</li>
+        <li><strong>Impermanent loss is exact CLMM maths</strong> for the range you set
+          (same formulas as Uniswap v3 / Orca Whirlpool / Raydium CLMM).</li>
+        <li><strong>Volume &amp; TVL are a 24h snapshot</strong> from CoinGecko — real
+          volume changes every day. Re-run the plan before committing funds.</li>
+        <li><strong>Simulator only.</strong> Nothing here executes a trade, moves funds
+          or asks for a wallet. This is not financial advice.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="card method">
+    <h2>How it works</h2>
+    <h3>How CoinGecko API is used</h3>
+    <p>Pool discovery, prices, 24h volume, TVL and transaction counts come from
+      CoinGecko's onchain data. With a <code>COINGECKO_API_KEY</code> set, the app
+      calls <code>api.coingecko.com/v3/onchain/…</code>; without a key it uses
+      CoinGecko's free GeckoTerminal API (<code>api.geckoterminal.com/api/v2</code>),
+      which serves the same onchain pool data with no key. SOL / stablecoin spot
+      prices come from the public <code>/simple/price</code> endpoint, which needs
+      no key. Data is cached server-side for 120 seconds.</p>
+    <h3>How Solana is used</h3>
+    <p>Every pool you open is verified against the Solana chain itself via the
+      public JSON-RPC endpoint: <code>getAccountInfo</code> confirms the pool
+      account exists and which DEX program owns it (Raydium AMM v4, Raydium CLMM,
+      Orca Whirlpool, Meteora DLMM…). For Raydium AMM v4 pools the 752-byte pool
+      state is decoded to recover the base/quote vault addresses, and
+      <code>getTokenAccountBalance</code> reads the real onchain reserves — the
+      onchain-implied price is shown next to CoinGecko's price so you can see
+      they agree. All reads are read-only; the app never asks for a wallet and
+      never signs or sends a transaction.</p>
+    <p class="attr">Data by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a>.
+      This tool is an independent simulator and is not affiliated with CoinGecko,
+      Raydium, Orca or Meteora.</p>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
